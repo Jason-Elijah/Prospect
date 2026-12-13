@@ -1,0 +1,46 @@
+# ---- Dependencies (reinstall with `npm install`) ----
+node_modules/
+
+# ---- Build / packaging output (if you package the app later) ----
+dist/
+out/
+build/
+release/
+*.asar
+*.exe
+*.msi
+*.dmg
+*.AppImage
+
+# ---- Secrets and local config ----
+# The app keeps its Google key in %APPDATA%\prospect\settings.json, outside this folder.
+# These are here in case anything like that is ever copied in.
+.env
+.env.*
+!.env.example
+settings.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ---- App data that may get copied in (business cache, exports, screenshots) ----
+search-cache/
+*.csv
+shots*/
+screenshots/
+
+# ---- Logs ----
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# ---- OS / editor clutter ----
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.lnk
+.vscode/
+.idea/
+*.swp

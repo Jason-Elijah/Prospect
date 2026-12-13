@@ -1,0 +1,19 @@
+{
+  "name": "prospect",
+  "productName": "Prospect",
+  "version": "1.0.0",
+  "description": "Find local businesses to pitch website-as-a-service to.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": {
+    "maplibre-gl": "^6.22.0"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0"
+  }
+}
